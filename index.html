@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-image: url(https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg?cs=srgb&dl=pexels-souvenirpixels-417074.jpg&fm=jpg);
+            background-size: cover;
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        div#caja1{
+            border: 2px solid black;
+            height: 200px;
+            width: 200px;
+            overflow: scroll;
+            cursor: cell;
+            transition: width 2s,background-color 2s;
+            transform: rotate(90x)2s;
+            box-shadow: 3px 3px 3px brown;
+            background-color:rgba(200, 100, 50, 1);
+        }
+        div#caja1:hover{
+            width: 400px;
+            background-color:aqua;
+            transform: scaleY(4);
+        }
+        #caja-login{
+            padding: 20px;
+            color: white;
+            background-color: rgba(0,0, 0,0.5);
+            border-radius: 10px;
+        }
+        #caja-login img{
+            border-radius: 50%;
+            width: 30%;
+        }
+        #caja-login form{
+            text-align: right;
+        }
+        #caja-login form input{
+            font-size: 0.5em;
+        }
+    </style>
+</head>
+<body>
+    <div id="caja-login">
+        <h1>Registrese</h1>
+        <img src="images/usuario.png" alt="">
+        <form action="login.php">
+            <p>
+            <label for="usuario">Usuario
+                <input type="text" name="usuario" id="usuario">
+            </label>
+            </p>
+            <p>
+            <label for="contraseña">Contraseña
+                <input type="password" name="contraseña" id="contraseña">
+            </label>
+            </p>
+            <p>
+            <label for="enviar">
+                <input type="submit" name="enviar" id="enviar">
+            </label>
+            </p>
+        </form>
+    </div>
+</body>
+</html>
